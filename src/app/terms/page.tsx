@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import GlassCard from "../../components/GlassCard";
 
-export const metadata: Metadata = {
-  title: "Terms of Service | RedDoraLabs",
+export const metadata = {
+  title: "Terms & Conditions | RedDoraLabs",
+  description: "Read the terms and conditions for using RedDoraLabs services.",
 };
 
 const terms = [
@@ -45,12 +46,12 @@ const terms = [
 
 export default function TermsPage() {
   return (
-    <main className="min-h-screen bg-[#080b16] px-6 py-20 text-white">
+    <main className="min-h-screen bg-[#050508] px-6 py-20 text-white">
       <div className="mx-auto max-w-5xl">
         <h1 className="mb-4 text-4xl font-bold">
           Terms of Service
         </h1>
-
+\
         <p className="mb-12 text-gray-400">
           Please read these terms carefully before using
           RedDoraLabs services.
