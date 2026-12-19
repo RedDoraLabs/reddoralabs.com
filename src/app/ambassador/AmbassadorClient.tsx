@@ -845,7 +845,7 @@ export default function AmbassadorClient() {
                       required
                       value={formData.college}
                       onChange={(e) => setFormData({ ...formData, college: e.target.value })}
-                      placeholder="e.g. Pillai HOC, Navi Mumbai"
+                      placeholder="e.g. DY Patil University, Navi Mumbai"
                       className="w-full bg-[#050508] border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white placeholder-zinc-600 focus:outline-none focus:border-primary/60 transition-colors"
                     />
                   </div>
