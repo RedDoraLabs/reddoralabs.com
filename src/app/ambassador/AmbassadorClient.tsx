@@ -6,9 +6,7 @@ import {
   ArrowRight,
   Award,
   Briefcase,
-  Calendar,
   CheckCircle2,
-  Coins,
   Crown,
   Globe,
   Megaphone,
@@ -16,7 +14,6 @@ import {
   Rocket,
   Send,
   ShieldCheck,
-  Sparkles,
   TrendingUp,
   Trophy,
   Users,
@@ -184,28 +181,7 @@ export default function AmbassadorClient() {
     { activity: "Run a campus cyber awareness session (up to 20 attendees)", points: 25, limit: "Max 2" },
     { activity: "Lead a campus workshop or community event (21+ attendees)", points: 40, limit: "Max 2" },
     { activity: "Opt-in attendee who attends a paid public workshop", points: 2, limit: "Per attendee · Max 20/event" },
-    { activity: "Qualified opt-in business intro converting to paid engagement", points: 50, limit: "Max 2 (+ cash comm.)" },
-  ];
-
-  const earningRoutes = [
-    {
-      icon: Sparkles,
-      title: "Paid Creator & Ops Tasks",
-      payout: "₹500 – ₹2,500",
-      desc: "Opt-in scoped bounties for video edits, security explainers, research, or event ops — rate & deadline agreed upfront.",
-    },
-    {
-      icon: Calendar,
-      title: "Workshop Organizer Share",
-      payout: "10% Net Share",
-      desc: "Co-host an approved paid college or public workshop and earn a pre-agreed organizer fee (₹1,000–₹3,000) or 10% net revenue share.",
-    },
-    {
-      icon: Coins,
-      title: "Verified Client Intro",
-      payout: "5% up to ₹5,000",
-      desc: "Warm, consent-based introduction for VAPT or AI security audits. Our staff handles sales & testing; commission paid after invoice settlement.",
-    },
+    { activity: "Qualified opt-in business intro converting to paid engagement", points: 50, limit: "Max 2" },
   ];
 
   const benefits = [
@@ -356,7 +332,8 @@ export default function AmbassadorClient() {
         >
           Join RedDoraLabs Campus Ambassador Season 2 (Jan–Mar 2027). Host cyber
           sessions, create real technical proof-of-work, earn verifiable
-          credentials, and unlock paid creator &amp; event opportunities — with{" "}
+          credentials, and gain priority access to apply for limited paid
+          assignments or performance-based internships — with{" "}
           <strong className="text-zinc-200">zero joining fee</strong>.
         </motion.p>
 
@@ -561,43 +538,57 @@ export default function AmbassadorClient() {
         </div>
       </section>
 
-      {/* Paid Earning Opportunities */}
-      <section className="max-w-6xl mx-auto px-6 mb-20 relative z-10">
-        <div className="text-center mb-12">
-          <span className="text-xs font-mono uppercase tracking-widest text-emerald-400 block mb-2">
-            Performance-Linked Compensation
-          </span>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
-            Optional Paid Work &amp; Revenue Share
-          </h2>
-          <p className="text-zinc-400 max-w-2xl mx-auto text-sm sm:text-base">
-            Recognition points and cash earnings are strictly separate. When funded work or paid
-            events open up, scope, rate, and payout date are agreed in writing beforehand.
-          </p>
-        </div>
+      {/* Paid Assignments & Internship Policy */}
+      <section className="max-w-5xl mx-auto px-6 mb-20 relative z-10">
+        <motion.div
+          custom={0}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true }}
+          variants={fadeUp}
+          className="glass p-8 sm:p-10 rounded-3xl border border-emerald-500/25 relative overflow-hidden"
+        >
+          <div className="absolute top-0 right-0 w-48 h-48 bg-emerald-500/5 rounded-full filter blur-3xl pointer-events-none" />
+          <div className="relative z-10">
+            <div className="flex items-center gap-3 mb-4">
+              <div className="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center shrink-0">
+                <Briefcase className="w-5 h-5 text-emerald-400" />
+              </div>
+              <div>
+                <span className="text-[11px] font-mono uppercase tracking-widest text-emerald-400 block">
+                  Selection-Based Opportunities
+                </span>
+                <h2 className="text-2xl sm:text-3xl font-extrabold text-white">
+                  Paid Assignments &amp; Performance-Based Internships
+                </h2>
+              </div>
+            </div>
 
-        <div className="grid md:grid-cols-3 gap-6">
-          {earningRoutes.map((route, i) => (
-            <motion.div
-              key={route.title}
-              custom={i}
-              initial="hidden"
-              whileInView="visible"
-              viewport={{ once: true }}
-              variants={fadeUp}
-              className="glass p-7 rounded-3xl border border-emerald-500/20 hover:border-emerald-400/40 transition-all"
-            >
-              <div className="w-10 h-10 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-4">
-                <route.icon className="w-5 h-5 text-emerald-400" />
+            <p className="text-sm sm:text-base text-zinc-300 leading-relaxed max-w-3xl mb-6">
+              Ambassadors may be invited to take on paid assignments or apply for a
+              performance-based internship. Opportunities are limited and subject to
+              selection. Before accepting any work, students will receive the
+              responsibilities, criteria, compensation, and payment schedule in
+              writing. Joining the ambassador program does not guarantee paid work or
+              income.
+            </p>
+
+            <div className="grid sm:grid-cols-3 gap-3 text-xs font-mono">
+              <div className="flex items-center gap-2 px-4 py-3 rounded-xl bg-[#050508]/70 border border-zinc-800/80 text-zinc-300">
+                <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                <span>Limited &amp; Selection-Based</span>
               </div>
-              <h3 className="text-lg font-bold text-white mb-1">{route.title}</h3>
-              <div className="text-2xl font-extrabold text-emerald-400 font-mono mb-3">
-                {route.payout}
+              <div className="flex items-center gap-2 px-4 py-3 rounded-xl bg-[#050508]/70 border border-zinc-800/80 text-zinc-300">
+                <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                <span>Written Terms Before Work</span>
               </div>
-              <p className="text-sm text-zinc-400 leading-relaxed">{route.desc}</p>
-            </motion.div>
-          ))}
-        </div>
+              <div className="flex items-center gap-2 px-4 py-3 rounded-xl bg-[#050508]/70 border border-zinc-800/80 text-zinc-300">
+                <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                <span>No Guaranteed Paid Income</span>
+              </div>
+            </div>
+          </div>
+        </motion.div>
       </section>
 
       {/* Tier System */}

@@ -4,11 +4,11 @@ import AmbassadorClient from "./AmbassadorClient";
 export const metadata: Metadata = {
   title: "Campus Ambassador Program — Season 2 | RedDoraLabs",
   description:
-    "Apply for RedDoraLabs Campus Ambassador Season 2 (Jan–Mar 2027). Lead cybersecurity sessions, create content, build verified proof of work, earn certificates, and access scoped paid opportunities. ₹0 fee.",
+    "Apply for RedDoraLabs Campus Ambassador Season 2 (Jan–Mar 2027). Lead cybersecurity sessions, create content, build verified proof of work, earn certificates, and apply for limited paid assignments or performance-based internships. ₹0 fee.",
   openGraph: {
     title: "Campus Ambassador Season 2 — The Next Wave | RedDoraLabs",
     description:
-      "12-week remote cybersecurity & AI campus program (Jan–Mar 2027). 3 tracks, verifiable credentials, founder mentorship, and scoped paid tasks. Apply free now.",
+      "12-week remote cybersecurity & AI campus program (Jan–Mar 2027). 3 tracks, verifiable credentials, founder mentorship, and limited paid assignment opportunities. Apply free now.",
     siteName: "RedDoraLabs",
     images: ["/logo-full.png"],
     type: "website",
