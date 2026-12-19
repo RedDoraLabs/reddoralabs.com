@@ -474,7 +474,7 @@ export default function AmbassadorClient() {
             What You Actually Gain
           </h2>
           <p className="text-zinc-400 max-w-lg mx-auto text-sm sm:text-base">
-            Tangible artifacts, verified credentials, and fair opportunities from a DPIIT-recognized
+            Tangible artifacts, verified credentials, and fair opportunities from a Private Limited Company
             cybersecurity startup.
           </p>
         </div>
