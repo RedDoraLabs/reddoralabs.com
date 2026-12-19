@@ -45,6 +45,7 @@ board-resolution*.html
 coi_document.pdf
 business_pan_url.pdf
 letter-of-authorization.html
+dsc-authority-letter.html
 company-letterhead.html
 office-name-board.html
 financial-projections*.html
@@ -56,8 +57,9 @@ offer-letter*.html
 offer-letter*.png
 offer-letters/
 generate-offer-letters*.js
-ambassador-offer-letter.html
-ambassador-onboarding-presentation.html
+ambassador-offer-letter*.html
+ambassador-onboarding-presentation*.html
+season-2-*.md
 founder-profile*.html
 
 # Client Documents
@@ -88,6 +90,11 @@ CLAUDE.md
 
 # Scratch / Temp
 scratch/
+
+# Local LMS database & private uploads (never commit student data)
+data/
+uploads/
+.local-dev-secret
 
 # Certificates
 certificates/
